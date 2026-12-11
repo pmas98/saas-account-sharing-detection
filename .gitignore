@@ -8,3 +8,6 @@ rba-dataset.zip
 *.csv
 *.zip
 .DS_Store
+.pytest_cache/
+*.joblib
+outputs/
