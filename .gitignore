@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+rba-dataset.csv
+rba-dataset.zip
+*.csv
+*.zip
+.DS_Store
